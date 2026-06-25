@@ -19,6 +19,15 @@ If you're following these steps at your own pace:
 - Set up your development environment
 - Configure Azure AI environment variables (see "Run the Agent Harness samples" below)
 
+### 🚀 Hermes Foundry deployment guide
+
+This copied repo includes an added plain-English deployment guide for deploying the Hermes Foundry sample from VS Code into Azure:
+
+- Markdown: [`docs/HERMES_FOUNDRY_VSCODE_DEPLOYMENT_GUIDE.md`](docs/HERMES_FOUNDRY_VSCODE_DEPLOYMENT_GUIDE.md)
+- PDF: [`docs/Hermes_Foundry_VSCode_Deployment_Guide.pdf`](docs/Hermes_Foundry_VSCode_Deployment_Guide.pdf)
+
+The Hermes-specific deployment folder is [`src/Hermes-Foundry`](src/Hermes-Foundry).
+
 ### 🧪 Run the Agent Harness samples
 
 This repository includes runnable .NET samples under `src/Agent-Harness`.
