@@ -1,0 +1,47 @@
+# build26-repo-template
+
+Template files will not be tracked by git.
+*.bak
+*.tmp
+
+# Source materials folder — contents excluded, README tracked
+_remove-before-publish/*
+!_remove-before-publish/README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files (except .vscode/mcp.json which we want)
+.idea/
+*.swp
+*.swo
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies (if applicable)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+src/Agent-Harness/ConsoleReactiveComponents/obj
+src/Agent-Harness/ConsoleReactiveFramework/obj
+src/Agent-Harness/Harness_Shared_Console/obj
+src/Agent-Harness/Harness_Shared_Console_OpenAI/obj/
+src/Agent-Harness/Harness_Step01_Research/obj/
+src/Agent-Harness/Harness_Step03_DataProcessing/obj/
+src/Agent-Harness/Harness_Step04_CodeExecution/obj/
+src/Agent-Harness/Harness_Step02_Research_WithBackgroundAgents/obj/
+
+src/Agent-Harness/ConsoleReactiveComponents/bin
+src/Agent-Harness/ConsoleReactiveFramework/bin
+src/Agent-Harness/Harness_Shared_Console/bin
+src/Agent-Harness/Harness_Shared_Console_OpenAI/bin/
+src/Agent-Harness/Harness_Step01_Research/bin/
+src/Agent-Harness/Harness_Step03_DataProcessing/bin/
+src/Agent-Harness/Harness_Step04_CodeExecution/bin/
+src/Agent-Harness/Harness_Step02_Research_WithBackgroundAgents/bin/
